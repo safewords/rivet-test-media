@@ -2,7 +2,7 @@
 
 The clips [rivet](https://github.com/safewords/rivet-transcoder)'s end-to-end
 tests run whole jobs over: every container and codec it reads, two seconds or
-less of each, three megabytes in all.
+less of each, four and a half megabytes in all.
 
 `crates/rivet/tests/media_e2e.rs` in rivet-transcoder reads them. Its CI fetches
 the commit named in `.github/ci/test-media.rev` there; `.github/ci/test-media.sh`
@@ -23,7 +23,8 @@ to compare with:
 - the colour bars are BT.601 as drawn, and BT.709 where rivet wrote the clip:
   a wrong matrix or swapped planes show.
 
-`manifest.json` says what is in each clip, and the tests hold rivet to it.
+`manifest.json` says what is in each clip, and the tests hold rivet to it. A
+picture's `pixel_format` is what it decodes to.
 
 | Clip | What it is for | Picture | Sound |
 |---|---|---|---|
@@ -38,6 +39,8 @@ to compare with:
 | `hevc10_eac3.mp4` | HEVC Main 10 and E-AC-3 in MP4 | h265 320x180, 48 frames at 24 | eac3 |
 | `av1_10bit_flac.mp4` | AV1 Main at 10 bits and FLAC in MP4 | av1 320x180, 48 frames at 24 | flac |
 | `hevc_hdr10.mp4` | HEVC Main 10, BT.2020 and PQ, no sound | h265 320x180, 48 frames at 24 | — |
+| `prores_hq_aac.mov` | ProRes 422 HQ, 4:2:2 at 10 bits, and AAC-LC: what an editor exports | prores 320x180, 48 frames at 24 | aac |
+| `prores_4444_alac.mov` | ProRes 4444, 4:4:4 at 12 bits with an alpha plane, and ALAC | prores 320x180, 48 frames at 24 | alac |
 | `h264_pcm.avi` | H.264 and 16-bit PCM in AVI | h264 320x180, 48 frames at 24 | pcm_s16le |
 | `h264_aac.mkv` | H.264 and AAC-LC in Matroska | h264 320x180, 48 frames at 24 | aac |
 | `h264_aac.ts` | H.264 and AAC in ADTS in an MPEG transport stream | h264 320x180, 48 frames at 24 | aac |

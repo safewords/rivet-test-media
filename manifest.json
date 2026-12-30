@@ -165,7 +165,7 @@
         "frame_rate": 24.0,
         "frames": 48,
         "height": 180,
-        "pixel_format": "Yuv420p",
+        "pixel_format": "Yuv422p10le",
         "rotation": 0,
         "sample_aspect": [
           1,
@@ -270,6 +270,57 @@
         "width": 320
       },
       "what": "HEVC Main 10, BT.2020 and PQ, no sound"
+    },
+    {
+      "audio": {
+        "channels": 2,
+        "codec": "aac",
+        "sample_rate": 48000
+      },
+      "audio_marks": true,
+      "container": "mp4",
+      "file": "prores_hq_aac.mov",
+      "marks": true,
+      "video": {
+        "codec": "prores",
+        "frame_rate": 24.0,
+        "frames": 48,
+        "height": 180,
+        "pixel_format": "Yuv422p10le",
+        "rotation": 0,
+        "sample_aspect": [
+          1,
+          1
+        ],
+        "width": 320
+      },
+      "what": "ProRes 422 HQ, 4:2:2 at 10 bits, and AAC-LC: what an editor exports"
+    },
+    {
+      "alpha": true,
+      "audio": {
+        "channels": 2,
+        "codec": "alac",
+        "sample_rate": 48000
+      },
+      "audio_marks": true,
+      "container": "mp4",
+      "file": "prores_4444_alac.mov",
+      "marks": true,
+      "video": {
+        "codec": "prores",
+        "frame_rate": 24.0,
+        "frames": 48,
+        "height": 180,
+        "pixel_format": "Yuv444p12le",
+        "rotation": 0,
+        "sample_aspect": [
+          1,
+          1
+        ],
+        "width": 320
+      },
+      "what": "ProRes 4444, 4:4:4 at 12 bits with an alpha plane, and ALAC"
     },
     {
       "audio": {

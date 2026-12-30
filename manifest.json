@@ -1,0 +1,729 @@
+{
+  "clips": [
+    {
+      "audio": {
+        "channels": 2,
+        "codec": "aac",
+        "sample_rate": 48000
+      },
+      "audio_marks": true,
+      "container": "mp4",
+      "file": "h264_aac.mp4",
+      "marks": true,
+      "video": {
+        "codec": "h264",
+        "frame_rate": 24.0,
+        "frames": 48,
+        "height": 180,
+        "pixel_format": "Yuv420p",
+        "rotation": 0,
+        "sample_aspect": [
+          1,
+          1
+        ],
+        "width": 320
+      },
+      "what": "H.264 and AAC-LC in MP4: the common upload"
+    },
+    {
+      "audio": {
+        "channels": 2,
+        "codec": "aac",
+        "sample_rate": 48000
+      },
+      "audio_marks": true,
+      "container": "mp4",
+      "file": "hevc_aac.mp4",
+      "marks": true,
+      "video": {
+        "codec": "h265",
+        "frame_rate": 24.0,
+        "frames": 48,
+        "height": 180,
+        "pixel_format": "Yuv420p",
+        "rotation": 0,
+        "sample_aspect": [
+          1,
+          1
+        ],
+        "width": 320
+      },
+      "what": "HEVC Main and AAC-LC in MP4"
+    },
+    {
+      "audio": {
+        "channels": 2,
+        "codec": "opus",
+        "sample_rate": 48000
+      },
+      "audio_marks": true,
+      "container": "mp4",
+      "file": "av1_opus.mp4",
+      "marks": true,
+      "video": {
+        "codec": "av1",
+        "frame_rate": 24.0,
+        "frames": 48,
+        "height": 180,
+        "pixel_format": "Yuv420p",
+        "rotation": 0,
+        "sample_aspect": [
+          1,
+          1
+        ],
+        "width": 320
+      },
+      "what": "AV1 Main and Opus in MP4"
+    },
+    {
+      "audio": {
+        "channels": 2,
+        "codec": "opus",
+        "sample_rate": 48000
+      },
+      "audio_marks": true,
+      "container": "mkv",
+      "file": "vp9_opus.webm",
+      "marks": true,
+      "video": {
+        "codec": "vp9",
+        "frame_rate": 24.0,
+        "frames": 48,
+        "height": 180,
+        "pixel_format": "Yuv420p",
+        "rotation": 0,
+        "sample_aspect": [
+          1,
+          1
+        ],
+        "width": 320
+      },
+      "what": "VP9 and Opus in WebM"
+    },
+    {
+      "audio": {
+        "channels": 2,
+        "codec": "vorbis",
+        "sample_rate": 48000
+      },
+      "audio_marks": true,
+      "container": "mkv",
+      "file": "vp8_vorbis.webm",
+      "marks": true,
+      "video": {
+        "codec": "vp8",
+        "frame_rate": 24.0,
+        "frames": 48,
+        "height": 180,
+        "pixel_format": "Yuv420p",
+        "rotation": 0,
+        "sample_aspect": [
+          1,
+          1
+        ],
+        "width": 320
+      },
+      "what": "VP8 and Vorbis in WebM"
+    },
+    {
+      "audio": {
+        "channels": 2,
+        "codec": "mp3",
+        "sample_rate": 48000
+      },
+      "audio_marks": true,
+      "container": "mp4",
+      "file": "mpeg4_mp3.mp4",
+      "marks": true,
+      "video": {
+        "codec": "mpeg4",
+        "frame_rate": 24.0,
+        "frames": 48,
+        "height": 180,
+        "pixel_format": "Yuv420p",
+        "rotation": 0,
+        "sample_aspect": [
+          1,
+          1
+        ],
+        "width": 320
+      },
+      "what": "MPEG-4 Part 2 and MP3 in MP4"
+    },
+    {
+      "audio": {
+        "channels": 2,
+        "codec": "alac",
+        "sample_rate": 48000
+      },
+      "audio_marks": true,
+      "container": "mp4",
+      "file": "prores_alac.mov",
+      "marks": true,
+      "video": {
+        "codec": "prores",
+        "frame_rate": 24.0,
+        "frames": 48,
+        "height": 180,
+        "pixel_format": "Yuv420p",
+        "rotation": 0,
+        "sample_aspect": [
+          1,
+          1
+        ],
+        "width": 320
+      },
+      "what": "ProRes 422 Proxy and ALAC in a QuickTime movie"
+    },
+    {
+      "audio": {
+        "channels": 2,
+        "codec": "ac3",
+        "sample_rate": 48000
+      },
+      "audio_marks": true,
+      "container": "mp4",
+      "file": "mpeg2_ac3.mov",
+      "marks": true,
+      "video": {
+        "codec": "mpeg2",
+        "frame_rate": 24.0,
+        "frames": 48,
+        "height": 180,
+        "pixel_format": "Yuv420p",
+        "rotation": 0,
+        "sample_aspect": [
+          1,
+          1
+        ],
+        "width": 320
+      },
+      "what": "MPEG-2 and AC-3 in a QuickTime movie"
+    },
+    {
+      "audio": {
+        "channels": 2,
+        "codec": "eac3",
+        "sample_rate": 48000
+      },
+      "audio_marks": true,
+      "container": "mp4",
+      "file": "hevc10_eac3.mp4",
+      "marks": true,
+      "video": {
+        "codec": "h265",
+        "frame_rate": 24.0,
+        "frames": 48,
+        "height": 180,
+        "pixel_format": "Yuv420p10le",
+        "rotation": 0,
+        "sample_aspect": [
+          1,
+          1
+        ],
+        "width": 320
+      },
+      "what": "HEVC Main 10 and E-AC-3 in MP4"
+    },
+    {
+      "audio": {
+        "channels": 2,
+        "codec": "flac",
+        "sample_rate": 48000
+      },
+      "audio_marks": true,
+      "container": "mp4",
+      "file": "av1_10bit_flac.mp4",
+      "marks": true,
+      "video": {
+        "codec": "av1",
+        "frame_rate": 24.0,
+        "frames": 48,
+        "height": 180,
+        "pixel_format": "Yuv420p10le",
+        "rotation": 0,
+        "sample_aspect": [
+          1,
+          1
+        ],
+        "width": 320
+      },
+      "what": "AV1 Main at 10 bits and FLAC in MP4"
+    },
+    {
+      "audio": null,
+      "container": "mp4",
+      "file": "hevc_hdr10.mp4",
+      "hdr": "pq",
+      "marks": true,
+      "video": {
+        "codec": "h265",
+        "frame_rate": 24.0,
+        "frames": 48,
+        "height": 180,
+        "pixel_format": "Yuv420p10le",
+        "rotation": 0,
+        "sample_aspect": [
+          1,
+          1
+        ],
+        "width": 320
+      },
+      "what": "HEVC Main 10, BT.2020 and PQ, no sound"
+    },
+    {
+      "audio": {
+        "channels": 2,
+        "codec": "pcm_s16le",
+        "sample_rate": 48000
+      },
+      "audio_marks": true,
+      "container": "avi",
+      "file": "h264_pcm.avi",
+      "marks": true,
+      "video": {
+        "codec": "h264",
+        "frame_rate": 24.0,
+        "frames": 48,
+        "height": 180,
+        "pixel_format": "Yuv420p",
+        "rotation": 0,
+        "sample_aspect": [
+          1,
+          1
+        ],
+        "width": 320
+      },
+      "what": "H.264 and 16-bit PCM in AVI"
+    },
+    {
+      "audio": {
+        "channels": 2,
+        "codec": "aac",
+        "sample_rate": 48000
+      },
+      "audio_marks": true,
+      "container": "mkv",
+      "file": "h264_aac.mkv",
+      "marks": true,
+      "video": {
+        "codec": "h264",
+        "frame_rate": 24.0,
+        "frames": 48,
+        "height": 180,
+        "pixel_format": "Yuv420p",
+        "rotation": 0,
+        "sample_aspect": [
+          1,
+          1
+        ],
+        "width": 320
+      },
+      "what": "H.264 and AAC-LC in Matroska"
+    },
+    {
+      "audio": {
+        "channels": 2,
+        "codec": "aac",
+        "sample_rate": 48000
+      },
+      "audio_marks": true,
+      "container": "ts",
+      "file": "h264_aac.ts",
+      "marks": true,
+      "video": {
+        "codec": "h264",
+        "frame_rate": 24.0,
+        "frames": 48,
+        "height": 180,
+        "pixel_format": "Yuv420p",
+        "rotation": 0,
+        "sample_aspect": [
+          1,
+          1
+        ],
+        "width": 320
+      },
+      "what": "H.264 and AAC in ADTS in an MPEG transport stream"
+    },
+    {
+      "audio": {
+        "channels": 2,
+        "codec": "ac3",
+        "sample_rate": 48000
+      },
+      "audio_marks": true,
+      "container": "ts",
+      "file": "mpeg2_ac3.ts",
+      "marks": true,
+      "video": {
+        "codec": "mpeg2",
+        "frame_rate": 24.0,
+        "frames": 48,
+        "height": 180,
+        "pixel_format": "Yuv420p",
+        "rotation": 0,
+        "sample_aspect": [
+          1,
+          1
+        ],
+        "width": 320
+      },
+      "what": "MPEG-2 and AC-3 in an MPEG transport stream: broadcast"
+    },
+    {
+      "audio": null,
+      "container": "ps",
+      "file": "mpeg2.mpg",
+      "marks": true,
+      "video": {
+        "codec": "mpeg2",
+        "frame_rate": 24.0,
+        "frames": 48,
+        "height": 180,
+        "pixel_format": "Yuv420p",
+        "rotation": 0,
+        "sample_aspect": [
+          1,
+          1
+        ],
+        "width": 320
+      },
+      "what": "MPEG-2 in an MPEG program stream, no sound: a DVD's"
+    },
+    {
+      "audio": {
+        "channels": 2,
+        "codec": "aac",
+        "sample_rate": 48000
+      },
+      "audio_marks": true,
+      "container": "mp4",
+      "file": "h264_aac_640x360.mp4",
+      "marks": true,
+      "video": {
+        "codec": "h264",
+        "frame_rate": 24.0,
+        "frames": 48,
+        "height": 360,
+        "pixel_format": "Yuv420p",
+        "rotation": 0,
+        "sample_aspect": [
+          1,
+          1
+        ],
+        "width": 640
+      },
+      "what": "640x360: large enough for the transcoder's video ladder"
+    },
+    {
+      "audio": {
+        "channels": 2,
+        "codec": "aac",
+        "sample_rate": 48000
+      },
+      "audio_marks": true,
+      "container": "mp4",
+      "file": "h264_60fps.mp4",
+      "marks": true,
+      "video": {
+        "codec": "h264",
+        "frame_rate": 60.0,
+        "frames": 120,
+        "height": 180,
+        "pixel_format": "Yuv420p",
+        "rotation": 0,
+        "sample_aspect": [
+          1,
+          1
+        ],
+        "width": 320
+      },
+      "what": "60 frames a second"
+    },
+    {
+      "audio": {
+        "channels": 2,
+        "codec": "aac",
+        "sample_rate": 48000
+      },
+      "audio_marks": true,
+      "container": "mp4",
+      "file": "h264_ntsc.mp4",
+      "marks": true,
+      "video": {
+        "codec": "h264",
+        "frame_rate": 29.97,
+        "frames": 60,
+        "height": 180,
+        "pixel_format": "Yuv420p",
+        "rotation": 0,
+        "sample_aspect": [
+          1,
+          1
+        ],
+        "width": 320
+      },
+      "what": "30000/1001 frames a second"
+    },
+    {
+      "audio": {
+        "channels": 2,
+        "codec": "aac",
+        "sample_rate": 48000
+      },
+      "audio_marks": true,
+      "container": "mp4",
+      "file": "h264_portrait.mp4",
+      "marks": true,
+      "video": {
+        "codec": "h264",
+        "frame_rate": 24.0,
+        "frames": 48,
+        "height": 320,
+        "pixel_format": "Yuv420p",
+        "rotation": 0,
+        "sample_aspect": [
+          1,
+          1
+        ],
+        "width": 180
+      },
+      "what": "taller than wide"
+    },
+    {
+      "audio": null,
+      "container": "mp4",
+      "file": "h264_rotated.mp4",
+      "marks": true,
+      "video": {
+        "codec": "h264",
+        "frame_rate": 24.0,
+        "frames": 48,
+        "height": 320,
+        "pixel_format": "Yuv420p",
+        "rotation": 90,
+        "sample_aspect": [
+          1,
+          1
+        ],
+        "width": 180
+      },
+      "what": "stored on its side with a quarter turn in the track header: a phone's"
+    },
+    {
+      "audio": null,
+      "container": "mp4",
+      "file": "h264_anamorphic.mp4",
+      "marks": true,
+      "video": {
+        "codec": "h264",
+        "frame_rate": 24.0,
+        "frames": 48,
+        "height": 180,
+        "pixel_format": "Yuv420p",
+        "rotation": 0,
+        "sample_aspect": [
+          4,
+          3
+        ],
+        "width": 240
+      },
+      "what": "samples wider than tall: 240x180 shown as 320x180"
+    },
+    {
+      "audio": null,
+      "container": "mp4",
+      "file": "h264_odd.mp4",
+      "marks": true,
+      "video": {
+        "codec": "h264",
+        "frame_rate": 24.0,
+        "frames": 48,
+        "height": 181,
+        "pixel_format": "Yuv420p",
+        "rotation": 0,
+        "sample_aspect": [
+          1,
+          1
+        ],
+        "width": 321
+      },
+      "what": "an odd width and height"
+    },
+    {
+      "audio": null,
+      "container": "mp4",
+      "file": "h264_silent.mp4",
+      "marks": true,
+      "video": {
+        "codec": "h264",
+        "frame_rate": 24.0,
+        "frames": 48,
+        "height": 180,
+        "pixel_format": "Yuv420p",
+        "rotation": 0,
+        "sample_aspect": [
+          1,
+          1
+        ],
+        "width": 320
+      },
+      "what": "no sound"
+    },
+    {
+      "audio": null,
+      "container": "mp4",
+      "file": "h264_browser.mp4",
+      "video": {
+        "codec": "h264",
+        "frame_rate": 28.451,
+        "frames": 56,
+        "height": 96,
+        "pixel_format": "Yuv420p",
+        "rotation": 0,
+        "sample_aspect": [
+          1,
+          1
+        ],
+        "width": 160
+      },
+      "what": "Chromium's MediaRecorder: fragments, frames of uneven length, a header that says 0.05 s"
+    },
+    {
+      "audio": {
+        "channels": 2,
+        "codec": "mp3",
+        "sample_rate": 48000
+      },
+      "audio_marks": true,
+      "container": "mp3",
+      "file": "sound.mp3",
+      "video": null,
+      "what": "MP3 alone"
+    },
+    {
+      "audio": {
+        "channels": 2,
+        "codec": "aac",
+        "sample_rate": 48000
+      },
+      "audio_marks": true,
+      "container": "mp4",
+      "file": "sound.m4a",
+      "video": null,
+      "what": "AAC-LC alone"
+    },
+    {
+      "audio": {
+        "channels": 2,
+        "codec": "flac",
+        "sample_rate": 48000
+      },
+      "audio_marks": true,
+      "container": "flac",
+      "file": "sound.flac",
+      "video": null,
+      "what": "FLAC alone"
+    },
+    {
+      "audio": {
+        "channels": 2,
+        "codec": "opus",
+        "sample_rate": 48000
+      },
+      "audio_marks": true,
+      "container": "ogg",
+      "file": "sound.opus",
+      "video": null,
+      "what": "Opus alone, in Ogg"
+    },
+    {
+      "audio": {
+        "channels": 2,
+        "codec": "vorbis",
+        "sample_rate": 48000
+      },
+      "audio_marks": true,
+      "container": "ogg",
+      "file": "sound.ogg",
+      "video": null,
+      "what": "Vorbis alone, in Ogg"
+    },
+    {
+      "audio": {
+        "channels": 2,
+        "codec": "aac",
+        "sample_rate": 48000
+      },
+      "container": "mp4",
+      "credit": "Big Buck Bunny, (c) 2008 Blender Foundation, peach.blender.org",
+      "file": "bbb_h264_360p_short.mp4",
+      "licence": "CC-BY-3.0",
+      "video": {
+        "codec": "h264",
+        "frame_rate": 24.0,
+        "frames": 48,
+        "height": 360,
+        "pixel_format": "Yuv420p",
+        "rotation": 0,
+        "sample_aspect": [
+          1,
+          1
+        ],
+        "width": 640
+      },
+      "what": "a film: camera movement, texture, music"
+    },
+    {
+      "audio": {
+        "channels": 2,
+        "codec": "opus",
+        "sample_rate": 48000
+      },
+      "container": "mkv",
+      "credit": "Big Buck Bunny, (c) 2008 Blender Foundation, peach.blender.org",
+      "file": "bbb_vp9_180p_short.webm",
+      "licence": "CC-BY-3.0",
+      "video": {
+        "codec": "vp9",
+        "frame_rate": 24.0,
+        "frames": 48,
+        "height": 180,
+        "pixel_format": "Yuv420p",
+        "rotation": 0,
+        "sample_aspect": [
+          1,
+          1
+        ],
+        "width": 320
+      },
+      "what": "the same film small, VP9 and Opus"
+    },
+    {
+      "broken": true,
+      "file": "empty.mp4",
+      "what": "no bytes at all"
+    },
+    {
+      "broken": true,
+      "file": "noise.mp4",
+      "what": "random bytes named .mp4"
+    },
+    {
+      "cut_short": true,
+      "file": "cut_short.mp4",
+      "what": "h264_aac.mp4 cut in half: an upload that stopped"
+    },
+    {
+      "broken": true,
+      "file": "no_index.mp4",
+      "what": "h264_aac.mp4 whose moov is gone"
+    }
+  ],
+  "flash_frames": 2,
+  "flashes": [
+    0.5,
+    1.5
+  ]
+}
